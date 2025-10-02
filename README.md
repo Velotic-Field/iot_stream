@@ -55,8 +55,8 @@ This guide is organized into focused chapters covering:
 - **Author**: Xu Desheng (dxu@ptc.com)
 - **Technical Review**: Rosu, Vladimir (vrosu@ptc.com)
 - **Software Version**: ThingWorx 10.0.1
-- **Documentation Version**: 0.1.0
-- **Last Updated**: September 2025
+- **Documentation Version**: 1.1.0
+- **Last Updated**: 2025-09-30
 
 For questions, feedback, or additional support, please contact the authors or refer to the official ThingWorx documentation.
 
